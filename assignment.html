@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <h3>(All Fields are required)</h3>
+
+    <form>
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Full Name:</label><br>
+            <input type="text" placeholder="Enter your full name" maxlength="30" required>
+            (Maximum 30 characters only)
+            <br><br>
+
+            <label>Register Number:</label><br>
+            <input type="text" placeholder="URK24CS9012"
+            pattern="URK24CS[0-9]{4}" required>
+            (use pattern for matching regno URK24CS9012 format)
+            <br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" placeholder="sample@gmail.com" required>
+            <br><br>
+
+            <label>Password:</label><br>
+            <input type="password" required>
+            <br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" required>
+            <br><br>
+
+            <label>Age:</label><br>
+            <input type="number" min="17" max="21" required>
+            (minimum 17 & maximum 21)
+            <br><br>
+
+            <label>Preferred Time:</label><br>
+            <input type="time">
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            <label>Department:</label><br>
+            <select required>
+                <option>--Select Department--</option>
+                <option>Computer Science</option>
+                <option>Information Technology</option>
+                <option>Artificial Intelligence</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+            </select>
+
+            <br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" name="gender" checked> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+
+            <br><br>
+
+            <label>Skills:</label><br>
+
+            <input type="checkbox" checked> HTML
+            <input type="checkbox"> CSS
+            <input type="checkbox"> JavaScript
+            <input type="checkbox"> Python
+
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label>Upload Resume:</label><br>
+            <input type="file">
+            <br><br>
+
+            <label>Portfolio Website:</label><br>
+            <input type="url" placeholder="https://example.com">
+            <br><br>
+
+            <label>Favorite Color:</label><br>
+            <input type="color">
+            <br><br>
+
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
